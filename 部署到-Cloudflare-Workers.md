@@ -1,3 +1,14 @@
+<!--toc:start-->
+
+- [Fork 该项目](#fork-该项目)
+- [设置自定义域名 / 路由](#设置自定义域名-路由)
+- [设置要部署到的 Cloudflare Worker 的名称](#设置要部署到的-cloudflare-worker-的名称)
+- [设置 Cloudflare API 令牌](#设置-cloudflare-api-令牌)
+- [配置虚空订阅器](#配置虚空订阅器)
+- [开启 Github Actions](#开启-github-actions)
+- [部署到 Cloudflaer Worker](#部署到-cloudflaer-worker)
+<!--toc:end-->
+
 ## Fork 该项目
 
 1. 在 `Code` 界面点击 <kbd>Star</kbd> 再点击 <kbd>Fork</kbd>，到达 `Create a new fork` 界面
