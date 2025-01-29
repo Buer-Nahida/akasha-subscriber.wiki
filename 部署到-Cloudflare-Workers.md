@@ -51,4 +51,4 @@ routes = [{ pattern = "example.example.com/*", zone_name = "example.com" }]
 
 ## 部署到 Cloudflaer Worker
 
-点击 <kbd>Run workflow</kbd>，再点击绿色的 <kbd>Run workflow</kbd>，等待一会，就部署成功了
+点击 <kbd>Run workflow</kbd>，再点击弹出菜单中的绿色的 <kbd>Run workflow</kbd>，等待一会，就部署成功了
