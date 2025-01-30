@@ -53,7 +53,7 @@ routes = [{ pattern = "example.example.com/*", zone_name = "example.com" }]
 
 ## 配置虚空订阅器
 
-虚空订阅器读取 YAML 格式的配置文件，你可以在 [虚空订阅器 Wiki](https://github.com/Buer-Nahida/akasha-subscriber/wiki/%E9%85%8D%E7%BD%AE%E9%80%89%E9%A1%B9) 中找到示例配置文件和所有配置项的解释，根据自己的需求编写配置文件
+虚空订阅器读取 YAML 格式的配置文件，你可以在 [配置订阅器](./配置订阅器) 中找到示例配置文件和所有配置项的解释，根据自己的需求编写配置文件
 
 ## 开启 Github Actions
 
