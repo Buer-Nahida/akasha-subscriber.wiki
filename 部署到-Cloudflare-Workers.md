@@ -22,17 +22,23 @@
 routes = [{ pattern = "www.nahida.im/*", zone_name = "nahida.im" }]
 ```
 
-然后在 `wrangler.toml` 文件中添加你的自定义域名（确保此域名已添加到 Cloudflare），例如：
+### 对于使用 Cloudflare 管理 DNS 的域名
+
+在 `wrangler.toml` 文件中添加如下内容：
 
 ```toml
 routes = [{ pattern = "example.example.com", custom_domain = true }]
 ```
 
-若你想添加路由，请用：
+### 对于未使用 Cloudflare 管理 DNS 的域名
+
+请使用 Worker 的路由功能，如下：
 
 ```toml
 routes = [{ pattern = "example.example.com/*", zone_name = "example.com" }]
 ```
+
+然后打开你的域名 DNS 管理面板，添加 `A` / `AAAA` / `CNAME` 记录，域名填路由的域名，这里为 `example.example.com`，内容填任意的 Cloudflare CDN 服务器，这里推荐使用 cmliu 大佬的优选域名 `cf.090227.xyz`
 
 ## 设置要部署到的 Cloudflare Worker 的名称
 
