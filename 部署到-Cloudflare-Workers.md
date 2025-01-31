@@ -2,6 +2,8 @@
 
 - [Fork 该项目](#fork-该项目)
 - [设置自定义域名 / 路由](#设置自定义域名-路由)
+  - [对于使用 Cloudflare 管理 DNS 的域名](#对于使用-cloudflare-管理-dns-的域名)
+  - [对于未使用 Cloudflare 管理 DNS 的域名](#对于未使用-cloudflare-管理-dns-的域名)
 - [设置要部署到的 Cloudflare Worker 的名称](#设置要部署到的-cloudflare-worker-的名称)
 - [设置 Cloudflare API 令牌](#设置-cloudflare-api-令牌)
 - [配置虚空订阅器](#配置虚空订阅器)
