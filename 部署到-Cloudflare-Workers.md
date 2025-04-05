@@ -18,11 +18,7 @@
 
 ## 设置自定义域名 / 路由
 
-点击 <kbd>wrangler.toml</kbd>，再点击铅笔图标的按钮，删掉下面这一行
-
-```toml
-routes = [{ pattern = "www.nahida.im/*", zone_name = "nahida.im" }]
-```
+点击 <kbd>wrangler.toml</kbd>，再点击铅笔图标的按钮，删掉以`routes =`开头的那一行
 
 ### 对于使用 Cloudflare 管理 DNS 的域名
 
